@@ -6,6 +6,7 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "verify": "bash scripts/verify.sh",
     "benchmark": "bun run index.ts",
     "benchmark:all": "bun run scripts/run-benchmarks.ts",
     "benchmark:example": "bun run index.ts benchmarks/bid-requirements-register/cases/case-001/candidate.example.json",

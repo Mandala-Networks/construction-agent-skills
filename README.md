@@ -62,7 +62,10 @@ decision rules are written and reviewed but the fixtures are not built yet.
 bun install
 bun run check           # typecheck, lint, tests, manifest parity, Codex adapter freshness
 bun run benchmark:all   # every checked-in example submission
+bun run verify          # both checks above
 ```
+
+GitHub Actions runs these fast checks on pull requests only.
 
 Score a single submission:
 
